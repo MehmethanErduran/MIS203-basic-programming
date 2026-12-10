@@ -1,22 +1,33 @@
-product = ("P-101", "Notebook", 75.0)
+# product = ("P-101", "Notebook", 75.0)
 
-code, name, price = product
+# code, name, price = product
 
-product[0] = "P-102"  # This will raise a TypeError because tuples are immutable.
-
-
-
-print(f"{code}: {name}, {price:.2f} TRY")
-# A tuple is useful for a small record we do not plan to change.
+# print(f"{code}: {name}, {price:.2f} TRY")
+# # A tuple is useful for a small record we do not plan to change.
 
 
-# Paketleme (Packing)
-ogrenci = ("Ali", 22, "MIS")
 
-# Açma (Unpacking)
-isim, yas, bolum = ogrenci
 
-print(f"İsim: {isim}, Yaş: {yas}, Bölüm: {bolum}")
+
+
+
+
+
+# # Paketleme (Packing)
+# ogrenci = ('Ali', 22, "MIS")
+
+# # Açma (Unpacking)
+# isim, yas, bolum = ogrenci
+
+# print(f"İsim: {isim}, Yaş: {yas}, Bölüm: {bolum}")
+
+
+
+
+
+
+
+
 
 my_savings = (1000, 500, 310, 4000, 5000, 670, 888)
 

@@ -4,8 +4,8 @@ total = 0.0
 
 print(len(sales))
 
-for amount in sales:
-    total += amount
+for sale in sales:
+    total += sale
     
 print(f"Total: {total:.2f} TRY")
 

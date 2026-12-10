@@ -27,43 +27,43 @@ print(ayse.ad, ayse.soyad, ayse.ortalama())       # Ayşe Demir 90.0
 
 # ----
 
-hesap1_sahip = "Ali"
-hesap1_bakiye = 1000
+# hesap1_sahip = "Ali"
+# hesap1_bakiye = 1000
 
-hesap2_sahip = "Ayşe"
-hesap2_bakiye = 500
+# hesap2_sahip = "Ayşe"
+# hesap2_bakiye = 500
 
-def para_yatir(bakiye, miktar):
-    return bakiye + miktar
+# def para_yatir(bakiye, miktar):
+#     return bakiye + miktar
 
-def para_cek(bakiye, miktar):
-    if miktar > bakiye:
-        print("Yetersiz bakiye")
-        return bakiye
-    return bakiye - miktar
+# def para_cek(bakiye, miktar):
+#     if miktar > bakiye:
+#         print("Yetersiz bakiye")
+#         return bakiye
+#     return bakiye - miktar
 
-hesap1_bakiye = para_yatir(hesap1_bakiye, 200)
-hesap2_bakiye = para_cek(hesap2_bakiye, 100)
+# hesap1_bakiye = para_yatir(hesap1_bakiye, 200)
+# hesap2_bakiye = para_cek(hesap2_bakiye, 100)
 
 # ----
 
-class BankaHesabi:
-    def __init__(self, sahip, bakiye=0):
-        self.sahip = sahip
-        self.bakiye = bakiye
+# class BankaHesabi:
+#     def __init__(self, sahip, bakiye=0):
+#         self.sahip = sahip
+#         self.bakiye = bakiye
 
-    def para_yatir(self, miktar):
-        self.bakiye += miktar
+#     def para_yatir(self, miktar):
+#         self.bakiye += miktar
 
-    def para_cek(self, miktar):
-        if miktar > self.bakiye:
-            print("Yetersiz bakiye")
-        else:
-            self.bakiye -= miktar
+#     def para_cek(self, miktar):
+#         if miktar > self.bakiye:
+#             print("Yetersiz bakiye")
+#         else:
+#             self.bakiye -= miktar
 
-ali = BankaHesabi("Ali", 1000)
-ayse = BankaHesabi("Ayşe", 500)
+# ali = BankaHesabi("Ali", 1000)
+# ayse = BankaHesabi("Ayşe", 500)
 
-ali.para_yatir(200)
-ayse.para_cek(100)
-print(ali.bakiye)   # 1200
+# ali.para_yatir(200)
+# ayse.para_cek(100)
+# print(ali.bakiye)   # 1200
