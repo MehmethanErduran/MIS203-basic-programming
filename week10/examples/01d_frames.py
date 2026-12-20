@@ -21,3 +21,25 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
+    
+    
+
+# import tkinter.font as tkfont
+
+# root = tk.Tk()
+# label = tk.Label(root, text="Left", width=12)
+# font = tkfont.nametofont(label.cget("font"))   # etiketin kullandığı yazı tipi
+
+# print(font.measure("0"))              # 9   → tek bir "0" kaç piksel
+# print(font.measure("0" * 12))         # 98  → 12 tane "0" kaç piksel
+# print(font.measure("1"))              # 6
+# print(label.winfo_reqwidth())         # 114 → etiketin istediği toplam genişlik
+
+
+
+# Ad	Çözünürlük	Toplam piksel
+# HD	1280 × 720	~0,9 milyon
+# FHD	1920 × 1080	~2,1 milyon
+# QHD (2K)	2560 × 1440	~3,7 milyon
+# 4K (UHD)	3840 × 2160	~8,3 milyon

@@ -7,5 +7,8 @@ def main():
     tk.Button(root, text="Select", command=lambda: message.set("Selected!")).pack(pady=10)
     root.mainloop()
     
+    def on_click():
+        message.set("Selected!")
+    
 if __name__ == "__main__":
     main()
