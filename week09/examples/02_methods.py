@@ -21,7 +21,7 @@ class Student:
 ali = Student("Ali", [80, 90, 70])
 ayse = Student("Ayse", [45, 50])
 
-ayse.add_grade(85)
+ayse.add_grade(84)
 
 print(f"{ali.name}: {ali.average():.2f} passed={ali.passed()}")
 print(f"{ayse.name}: {ayse.average():.2f} passed={ayse.passed()}")

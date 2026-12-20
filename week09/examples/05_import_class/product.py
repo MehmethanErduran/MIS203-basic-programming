@@ -21,7 +21,7 @@ class Product:
 
 
 if __name__ == "__main__":
-    test = Product("T-1", "Test item", 10.0, 5)
+    test = Product("T-1", "Test item", 100.0, 5)
     assert test.sell(5) is True
     assert test.stock == 0
     assert test.sell(1) is False
